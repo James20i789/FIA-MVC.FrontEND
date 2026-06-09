@@ -4,7 +4,7 @@ export const UserModel = {
       id: 1,
       name: "Administrador FIA",
       email: "admin@fia.edu.pe",
-      password: "123456",
+      password: "FIA2026Upeu",
       role: "Administrador"
     }
   ],
