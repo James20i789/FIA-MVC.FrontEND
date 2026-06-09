@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FIA | Actividades</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand sidebar-brand">
+      <div class="brand-logo">FIA</div>
+      <div>
+        <strong>Panel FIA</strong>
+        <span>Actividades</span>
+      </div>
+    </div>
+
+    <nav class="side-menu">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="participantes.html">Participantes</a>
+      <a href="actividades.html" class="active">Actividades</a>
+      <a href="#" id="logoutBtn">Cerrar sesión</a>
+    </nav>
+  </aside>
+
+  <main class="dashboard-main">
+    <header class="dashboard-header">
+      <div>
+        <h1>Actividades FIA</h1>
+        <p>Registra eventos académicos, talleres y campañas de participación.</p>
+      </div>
+    </header>
+
+    <section class="form-layout">
+      <article class="panel">
+        <h2>Nueva actividad</h2>
+
+        <form id="activityForm" class="form">
+          <div class="form-group">
+            <label for="title">Título de actividad</label>
+            <input type="text" id="title" required />
+          </div>
+
+          <div class="form-group">
+            <label for="date">Fecha</label>
+            <input type="date" id="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="category">Categoría</label>
+            <select id="category" required>
+              <option value="">Seleccione una categoría</option>
+              <option>Taller</option>
+              <option>Conferencia</option>
+              <option>Feria académica</option>
+              <option>Proyecto estudiantil</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="description">Descripción</label>
+            <textarea id="description" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Registrar actividad</button>
+        </form>
+      </article>
+
+      <article class="panel">
+        <h2>Actividades registradas</h2>
+        <div id="activityCards" class="activity-cards"></div>
+      </article>
+    </section>
+  </main>
+
+  <script type="module" src="../js/controller/activityController.js"></script>
+</body>
+</html>

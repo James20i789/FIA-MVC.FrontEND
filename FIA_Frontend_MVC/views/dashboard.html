@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FIA | Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand sidebar-brand">
+      <div class="brand-logo">FIA</div>
+      <div>
+        <strong>Panel FIA</strong>
+        <span>MVC Frontend</span>
+      </div>
+    </div>
+
+    <nav class="side-menu">
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="participantes.html">Participantes</a>
+      <a href="actividades.html">Actividades</a>
+      <a href="#" id="logoutBtn">Cerrar sesión</a>
+    </nav>
+  </aside>
+
+  <main class="dashboard-main">
+    <header class="dashboard-header">
+      <div>
+        <h1>Dashboard interactivo FIA</h1>
+        <p>Resumen de participación, actividades y registros académicos.</p>
+      </div>
+
+      <button class="btn btn-primary" id="refreshBtn">Actualizar datos</button>
+    </header>
+
+    <section class="dashboard-grid">
+      <article class="metric-card">
+        <span>Participantes</span>
+        <strong id="totalParticipantes">0</strong>
+        <small>Registrados en formularios</small>
+      </article>
+
+      <article class="metric-card">
+        <span>Actividades</span>
+        <strong id="totalActividades">0</strong>
+        <small>Eventos activos</small>
+      </article>
+
+      <article class="metric-card">
+        <span>Asistencia</span>
+        <strong id="porcentajeAsistencia">0%</strong>
+        <small>Promedio estimado</small>
+      </article>
+
+      <article class="metric-card">
+        <span>Escuelas</span>
+        <strong>5</strong>
+        <small>Áreas FIA</small>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel">
+        <h2>Participación por área</h2>
+        <div class="bar-list" id="barList"></div>
+      </article>
+
+      <article class="panel">
+        <h2>Actividades recientes</h2>
+        <ul class="activity-list" id="activityList"></ul>
+      </article>
+    </section>
+  </main>
+
+  <script type="module" src="../js/controller/dashboardController.js"></script>
+</body>
+</html>
