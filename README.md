@@ -7,7 +7,7 @@
     </td>
     <td valign="middle">
       <strong><code> JamesRios</code></strong><br>
-      Programador en desarrollo y autor del proyecto en <strong> Desarrollo del FRONTEND EN ARQUITECTURA MVC - FIA </strong>.
+      Programador en desarrollo y autor del proyecto <strong> FRONTEND EN ARQUITECTURA MVC - FIA </strong>.
       <br><br>
       <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
     </td>
